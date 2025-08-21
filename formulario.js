@@ -1,5 +1,7 @@
-var formulario = document.querySelector("#form")
-
+var formulario = document.querySelector(".form")
+//se corrige el querySelector al que llama
+var lista = document.getElementById("lista-de-invitados")
+//se agrega la var de la lista de invitados
 formulario.onsubmit = function(e) {
 
   e.prevent();
@@ -90,7 +92,7 @@ var corteLinea = document.createElement("br")
 elementoLista.appendChild(corteLinea)
 elementoLista.appendChild(botonBorrar);
 
- botonBorrar.onclick = function() {
+botonBorrar.onclick = function() {
 // this.parentNode.style.display = 'none';
 botonBorrar.parentNode.remove()
   }
